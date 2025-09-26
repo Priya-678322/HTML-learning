@@ -1,0 +1,53 @@
+<!-- <html>
+    <head>
+        <title>
+            textImage
+        </title>
+    </head>
+    <body>
+        <input type = "text" id = "input" >
+        <p id = "para">              </p>
+
+    </body>                                                   //using Event Listener
+    <script>
+        var inputbox = document.getElementById("input");
+        var para = document.getElementById("para");
+        function updatepara(){
+        para.textContent =  input.value;
+        }
+        inputbox.addEventListener("input",updatepara);
+
+    </script>
+</html> -->
+
+
+
+
+
+
+<!-- <input type = "text" id = box >
+<h1 id ="h1"></h1>
+<button onClick="update()">update the text</button>
+<script>                                                         //using siimple update button
+    var inp = document.getElementById("box");
+    function update(){
+        h1.textContent = inp.value;
+    }
+
+</script> -->
+
+
+
+
+<input type = "text" id = box onkeyup="update()">                     
+<h1 id ="h1"></h1>
+
+<script>
+    var inp = document.getElementById("box");                     //using onkeyUp
+    function update()
+    {
+        h1.textContent = inp.value;
+    }
+
+</script>
+

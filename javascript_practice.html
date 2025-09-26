@@ -1,0 +1,36 @@
+<html>
+  <head>
+    <title>My sampleJS</title>
+  </head>
+  <body>
+    <h1>Guess a Number</h1>
+    <input id="input1" />
+    <button onClick = "guessFunction()">Guess</button>
+    <p id="result"> Result </p>
+
+    <br>
+    <h3 id="score">Score</h3>
+    <script>
+      var tscore = 10;
+      var scoreVar = document.getElementById("score");
+      var resultVar = document.getElementById("result");
+      var in1 = document.getElementById("input1");
+     
+      function guessFunction(){
+      var guessNumber = Math.floor(Math.random()*10)+1;
+      if(guessNumber == in1.value){
+          resultVar.textContent = "You Found !!! Won!!!"
+       }
+       else {
+          tscore = tscore-1;
+          resultVar.textContent = "try Again"
+       }
+       scoreVar.textContent= "Score"+tscore
+       in1.value =""
+    }
+    </script>
+  </body>
+</html>
+
+
+

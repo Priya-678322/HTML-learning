@@ -1,0 +1,22 @@
+<html>
+    <head>
+    </head>
+    <body>
+        <input type="number" id = "num1"><br>
+        <input type="number" id = "num2"><br>
+        <button onClick="add()"> Add</button>
+        <H2>Result</H2>
+        <p id ="para"></p>
+
+        <script>
+            function add(){
+                var a =Number( document.getElementById("num1").value)+Number(document.getElementById("num2").value)
+                document.getElementById("para").textContent=a
+
+
+            }
+
+
+        </script>
+    </body>
+</html>

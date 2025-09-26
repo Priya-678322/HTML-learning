@@ -1,0 +1,47 @@
+<style>
+  div{
+    background-color:black;
+    height:200px;
+    width:200px;
+     transition: 2s;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+    font-size: 45px;
+     opacity:1;
+  }
+  .changewidth{
+    width:700px;
+    opacity:1;
+
+
+  }
+
+</style>
+
+<div id ="box1"></div>
+<br>
+<button onClick="changecolor()">change color</button>
+
+<script>
+var box = document.getElementById("box1");
+  
+
+function changecolor(){
+  box.style.backgroundColor = "pink"
+
+  box.textContent = "hello"
+  box.style.color ="black"
+
+
+  
+
+
+  box.setAttribute("class","changewidth")
+
+
+
+}
+
+</script>
+

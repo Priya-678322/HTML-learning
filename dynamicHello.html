@@ -1,0 +1,21 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+       
+        <button onClick = "add()">addddd</button>
+         <h1 id = "h1"></h1>
+         <div id ="div"></div>
+
+        <script>
+            var h = document.getElementById("h1")
+            var div = document.getElementById("div")
+            function add(){
+                var listItem = document.createElement("h1")
+                listItem.textContent="hello"
+                div.append(listItem)
+            }
+        </script>
+    </body>
+</html>
